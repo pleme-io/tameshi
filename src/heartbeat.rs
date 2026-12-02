@@ -224,7 +224,7 @@ impl HeartbeatChain {
             result,
             resource,
             signature_checked,
-            &crate::traits::SystemClock,
+            &crate::clock::SystemClock,
         )
     }
 
@@ -232,7 +232,7 @@ impl HeartbeatChain {
     ///
     /// The entry's `sequence`, `entry_hash`, and `previous_hash` are
     /// computed automatically. The caller provides the verification context
-    /// and a [`Clock`](crate::traits::Clock) implementation to control
+    /// and a [`Clock`](crate::clock::Clock) implementation to control
     /// timestamping.
     pub fn append_with_clock(
         &self,
@@ -241,7 +241,7 @@ impl HeartbeatChain {
         result: VerificationOutcome,
         resource: &str,
         signature_checked: Blake3Hash,
-        clock: &impl crate::traits::Clock,
+        clock: &impl crate::clock::Clock,
     ) -> HeartbeatEntry {
         let mut inner = self.inner.write().expect("HeartbeatChain lock poisoned");
         let sequence = inner.next_sequence;
@@ -1923,7 +1923,7 @@ mod tests {
 
     #[test]
     fn append_with_clock_uses_fixed_timestamp() {
-        use crate::traits::FixedClock;
+        use crate::clock::FixedClock;
 
         let fixed_time = chrono::DateTime::parse_from_rfc3339("2026-01-15T12:00:00Z")
             .unwrap()
@@ -1948,7 +1948,7 @@ mod tests {
 
     #[test]
     fn append_with_clock_deterministic_same_clock_same_hash() {
-        use crate::traits::FixedClock;
+        use crate::clock::FixedClock;
 
         let fixed_time = chrono::DateTime::parse_from_rfc3339("2026-06-01T00:00:00Z")
             .unwrap()

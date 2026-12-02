@@ -27,6 +27,7 @@ full = [
     "os-rng",
     "content-address",
     "merkle",
+    "heartbeat",
     "dep:ed25519-dalek",
     "dep:zeroize",
     "dep:thiserror",
@@ -52,6 +53,7 @@ os-rng = ["threshold", "rand_core/getrandom"]
 content-address = ["dep:serde_json", "dep:thiserror"]
 threshold = ["dep:frost-ed25519", "dep:rand_core", "dep:ed25519-dalek", "dep:zeroize", "dep:thiserror"]
 merkle = ["dep:rs_merkle"]
+heartbeat = ["dep:chrono", "dep:schemars", "dep:serde_json", "dep:thiserror", "dep:tokio", "dep:reqwest", "dep:object_store"]
 
 [dependencies]
 # Cryptographic hashing
@@ -123,6 +125,7 @@ pedantic = "warn"
 tokio-test = "0.4"
 criterion = { version = "0.5", features = ["html_reports"] }
 proptest = "1.6"
+tempfile = "3.14"
 
 [[test]]
 name = "merkle_lean"
@@ -131,6 +134,10 @@ required-features = ["merkle"]
 [[test]]
 name = "content_address"
 required-features = ["content-address"]
+
+[[test]]
+name = "heartbeat_lean"
+required-features = ["heartbeat"]
 
 [[test]]
 name = "artifact_matrix"

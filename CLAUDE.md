@@ -20,6 +20,7 @@ cargo test          # 1834 tests (1712 lib + 122 across 6 integration files; cou
 cargo test --no-default-features --features threshold   # the lean build: the threshold module alone
 cargo test --no-default-features --features content-address   # ContentAddress alone (serde_json only)
 cargo test --no-default-features --features merkle --test merkle_lean   # hash, merkle, sparse_merkle alone
+cargo test --no-default-features --features heartbeat   # heartbeat, hash, clock, error alone; no frost
 cargo build --release
 ```
 
@@ -34,7 +35,12 @@ vectors: `tests/content_address.rs`. `merkle` is the `hash`, `merkle` and
 `sparse_merkle` modules alone (`Blake3Hash`, `compute_leaf_root`,
 `leaf_inclusion_proof`, `verify_leaf_inclusion`, `SparseMerkleTree`); it links
 blake3, rs_merkle, serde and const-hex, nothing else
-(`tests/merkle_lean.rs`). `ed25519-dalek`, `zeroize` and `thiserror` are
+(`tests/merkle_lean.rs`). `heartbeat` is the `heartbeat`, `hash`, `clock` and
+`error` modules alone (`HeartbeatChain` and its emitters, `Blake3Hash`,
+`Clock`); it links chrono, schemars, serde_json, thiserror, tokio, reqwest and
+object_store, and never threshold, frost-ed25519 or ed25519-dalek
+(`tests/heartbeat_lean.rs` reads the resolved tree with `cargo tree`).
+`traits::{Clock, SystemClock, FixedClock}` re-export `clock`. `ed25519-dalek`, `zeroize` and `thiserror` are
 optional: `full` and `threshold` link them, `content-address` links
 `thiserror`. blue's runtime depends on
 `default-features = false, features = ["threshold"]`, which links no tokio,

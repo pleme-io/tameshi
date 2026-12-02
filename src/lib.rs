@@ -53,6 +53,11 @@
 //!   `Blake3Hash`, the domain-separated leaf root with its inclusion proofs,
 //!   and the sparse Merkle tree. It links `blake3`, `rs_merkle`, `serde` and
 //!   `const-hex`.
+//! - `heartbeat`: the `heartbeat`, `hash`, `clock` and `error` modules alone:
+//!   `HeartbeatChain`, `HeartbeatEvent`, `VerificationOutcome`,
+//!   `VerifierIdentity`, its emitters and `Blake3Hash`. It links `chrono`,
+//!   `schemars`, `serde_json`, `thiserror`, `tokio`, `reqwest` and `object_store`, and
+//!   no `threshold`, `os-rng`, `frost-ed25519` or `ed25519-dalek`.
 
 macro_rules! full {
     ($($item:item)*) => {
@@ -83,13 +88,11 @@ full! {
     pub mod config;
     pub mod encrypted_chain;
     pub mod ephemeral_attestation;
-    pub mod error;
     pub mod forensics;
     pub mod fragment_collector;
     pub mod fragment_extension;
     pub mod gating;
     pub mod global;
-    pub mod heartbeat;
     pub mod iac_attestation;
     pub mod node_salt;
     pub mod pedersen;
@@ -109,10 +112,16 @@ full! {
     pub mod zk_bpf;
 }
 
+#[cfg(any(feature = "full", feature = "heartbeat"))]
+pub mod clock;
 #[cfg(feature = "content-address")]
 pub mod content_address;
-#[cfg(any(feature = "full", feature = "merkle"))]
+#[cfg(any(feature = "full", feature = "heartbeat"))]
+pub mod error;
+#[cfg(any(feature = "full", feature = "merkle", feature = "heartbeat"))]
 pub mod hash;
+#[cfg(any(feature = "full", feature = "heartbeat"))]
+pub mod heartbeat;
 #[cfg(any(feature = "full", feature = "merkle"))]
 pub mod merkle;
 #[cfg(any(feature = "full", feature = "merkle"))]

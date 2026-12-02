@@ -14,7 +14,7 @@ use std::str::FromStr;
 #[derive(Clone, PartialEq, Eq, PartialOrd, Ord, Hash, Serialize, Deserialize)]
 pub struct Blake3Hash(#[serde(with = "hex_bytes")] pub [u8; 32]);
 
-full! {
+#[cfg(any(feature = "full", feature = "heartbeat"))]
 impl schemars::JsonSchema for Blake3Hash {
     fn schema_name() -> String {
         "Blake3Hash".to_string()
@@ -27,7 +27,6 @@ impl schemars::JsonSchema for Blake3Hash {
             ..Default::default()
         })
     }
-}
 }
 
 impl AsRef<[u8]> for Blake3Hash {

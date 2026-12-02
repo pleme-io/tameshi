@@ -41,6 +41,7 @@ pub enum TameshiError {
     #[error("configuration error: {0}")]
     ConfigError(String),
 
+    #[cfg(feature = "threshold")]
     #[error("threshold signing refused: {0}")]
     Threshold(#[from] crate::threshold::ThresholdError),
 }
