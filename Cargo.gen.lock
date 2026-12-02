@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
-  "cargo_lock_sha256": "cfcd82900d9584b85ffb8f69aa8d0ef05aebf576c02ae395cf9d0fbb37be5f72",
+  "cargo_lock_sha256": "ee9c081a84612d5ce933fd7bbb829410eff966b825685f56bb31a2914ec94324",
   "manifest_sha256": {
-    "Cargo.toml": "d6ee5c733119e8a54edbec43f7c778029a1248c6b129ea70aacc12a79816e9f8"
+    "Cargo.toml": "27efa5b1994224b0e5fe6159e94ae07394c7d0ed9f877ebf55c49819c7200aff"
   },
   "target_resolves": {
     "base": {
@@ -138,7 +138,7 @@
         "build_dependencies": [],
         "features": []
       },
-      "arrayvec-0.7.8": {
+      "arrayvec-0.7.9": {
         "runtime_dependencies": [],
         "build_dependencies": [],
         "features": []
@@ -210,7 +210,7 @@
           },
           {
             "name": "zeroize",
-            "package_key": "zeroize-1.9.1",
+            "package_key": "zeroize-1.9.2",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -230,7 +230,7 @@
         "build_dependencies": [
           {
             "name": "cc",
-            "package_key": "cc-1.11.2",
+            "package_key": "cc-1.12.0",
             "kind": "build",
             "features": [
               "parallel"
@@ -299,7 +299,7 @@
           },
           {
             "name": "bytes",
-            "package_key": "bytes-1.12.1",
+            "package_key": "bytes-1.12.2",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -309,7 +309,7 @@
           },
           {
             "name": "form_urlencoded",
-            "package_key": "form_urlencoded-1.2.2",
+            "package_key": "form_urlencoded-1.2.3",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -331,7 +331,7 @@
           },
           {
             "name": "http",
-            "package_key": "http-1.5.0",
+            "package_key": "http-1.6.0",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -361,7 +361,7 @@
           },
           {
             "name": "hyper",
-            "package_key": "hyper-1.12.0",
+            "package_key": "hyper-1.13.0",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -435,7 +435,7 @@
           },
           {
             "name": "pin_project_lite",
-            "package_key": "pin-project-lite-0.2.17",
+            "package_key": "pin-project-lite-0.2.19",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -568,7 +568,7 @@
         "runtime_dependencies": [
           {
             "name": "bytes",
-            "package_key": "bytes-1.12.1",
+            "package_key": "bytes-1.12.2",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -588,7 +588,7 @@
           },
           {
             "name": "http",
-            "package_key": "http-1.5.0",
+            "package_key": "http-1.6.0",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -628,7 +628,7 @@
           },
           {
             "name": "pin_project_lite",
-            "package_key": "pin-project-lite-0.2.17",
+            "package_key": "pin-project-lite-0.2.19",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -873,12 +873,12 @@
           "default"
         ]
       },
-      "byteorder-1.5.0": {
+      "byteorder-1.5.1": {
         "runtime_dependencies": [],
         "build_dependencies": [],
         "features": []
       },
-      "bytes-1.12.1": {
+      "bytes-1.12.2": {
         "runtime_dependencies": [],
         "build_dependencies": [],
         "features": [
@@ -891,11 +891,11 @@
         "build_dependencies": [],
         "features": []
       },
-      "cc-1.11.2": {
+      "cc-1.12.0": {
         "runtime_dependencies": [
           {
             "name": "find_msvc_tools",
-            "package_key": "find-msvc-tools-0.1.15",
+            "package_key": "find-msvc-tools-0.1.16",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -1079,11 +1079,11 @@
         "build_dependencies": [],
         "features": []
       },
-      "clap-4.6.7": {
+      "clap-4.6.10": {
         "runtime_dependencies": [
           {
             "name": "clap_builder",
-            "package_key": "clap_builder-4.6.7",
+            "package_key": "clap_builder-4.6.10",
             "kind": "normal",
             "features": [],
             "uses_default_features": false,
@@ -1093,7 +1093,7 @@
           },
           {
             "name": "clap_derive",
-            "package_key": "clap_derive-4.6.7",
+            "package_key": "clap_derive-4.6.9",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -1114,7 +1114,7 @@
           "usage"
         ]
       },
-      "clap_builder-4.6.7": {
+      "clap_builder-4.6.10": {
         "runtime_dependencies": [
           {
             "name": "anstream",
@@ -1138,7 +1138,7 @@
           },
           {
             "name": "clap_lex",
-            "package_key": "clap_lex-1.1.1",
+            "package_key": "clap_lex-1.1.2",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -1167,7 +1167,7 @@
           "usage"
         ]
       },
-      "clap_derive-4.6.7": {
+      "clap_derive-4.6.9": {
         "runtime_dependencies": [
           {
             "name": "heck",
@@ -1217,7 +1217,7 @@
           "default"
         ]
       },
-      "clap_lex-1.1.1": {
+      "clap_lex-1.1.2": {
         "runtime_dependencies": [],
         "build_dependencies": [],
         "features": []
@@ -1226,7 +1226,7 @@
         "runtime_dependencies": [
           {
             "name": "cc",
-            "package_key": "cc-1.11.2",
+            "package_key": "cc-1.12.0",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -1269,9 +1269,20 @@
         "build_dependencies": [],
         "features": []
       },
-      "constant_time_eq-0.4.2": {
+      "constant_time_eq-0.6.2": {
         "runtime_dependencies": [],
-        "build_dependencies": [],
+        "build_dependencies": [
+          {
+            "name": "rustversion",
+            "package_key": "rustversion-1.0.23",
+            "kind": "build",
+            "features": [],
+            "uses_default_features": true,
+            "optional": false,
+            "target": null,
+            "tree": "host"
+          }
+        ],
         "features": [
           "std"
         ]
@@ -1387,7 +1398,7 @@
           },
           {
             "name": "clap",
-            "package_key": "clap-4.6.7",
+            "package_key": "clap-4.6.10",
             "kind": "normal",
             "features": [
               "std"
@@ -1485,7 +1496,7 @@
           },
           {
             "name": "regex",
-            "package_key": "regex-1.13.1",
+            "package_key": "regex-1.13.2",
             "kind": "normal",
             "features": [
               "std"
@@ -1537,7 +1548,7 @@
           },
           {
             "name": "walkdir",
-            "package_key": "walkdir-2.5.0",
+            "package_key": "walkdir-2.5.1",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -1697,7 +1708,7 @@
           },
           {
             "name": "zeroize",
-            "package_key": "zeroize-1.9.1",
+            "package_key": "zeroize-1.9.2",
             "kind": "normal",
             "features": [],
             "uses_default_features": false,
@@ -1855,7 +1866,7 @@
         "runtime_dependencies": [
           {
             "name": "litrs",
-            "package_key": "litrs-1.0.1",
+            "package_key": "litrs-1.1.0",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -1944,7 +1955,7 @@
           },
           {
             "name": "zeroize",
-            "package_key": "zeroize-1.9.1",
+            "package_key": "zeroize-1.9.2",
             "kind": "normal",
             "features": [],
             "uses_default_features": false,
@@ -2127,7 +2138,7 @@
           "toml"
         ]
       },
-      "find-msvc-tools-0.1.15": {
+      "find-msvc-tools-0.1.16": {
         "runtime_dependencies": [],
         "build_dependencies": [],
         "features": []
@@ -2140,7 +2151,7 @@
           "std"
         ]
       },
-      "form_urlencoded-1.2.2": {
+      "form_urlencoded-1.2.3": {
         "runtime_dependencies": [
           {
             "name": "percent_encoding",
@@ -2164,7 +2175,7 @@
         "runtime_dependencies": [
           {
             "name": "byteorder",
-            "package_key": "byteorder-1.5.0",
+            "package_key": "byteorder-1.5.1",
             "kind": "normal",
             "features": [],
             "uses_default_features": false,
@@ -2226,7 +2237,7 @@
           },
           {
             "name": "postcard",
-            "package_key": "postcard-1.1.3",
+            "package_key": "postcard-1.2.0",
             "kind": "normal",
             "features": [
               "alloc"
@@ -2290,7 +2301,7 @@
           },
           {
             "name": "zeroize",
-            "package_key": "zeroize-1.9.1",
+            "package_key": "zeroize-1.9.2",
             "kind": "normal",
             "features": [
               "alloc",
@@ -2764,7 +2775,7 @@
           },
           {
             "name": "pin_project_lite",
-            "package_key": "pin-project-lite-0.2.17",
+            "package_key": "pin-project-lite-0.2.19",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -2801,7 +2812,7 @@
           "std"
         ]
       },
-      "gen-macros-0.1.57": {
+      "gen-macros-0.1.59": {
         "runtime_dependencies": [
           {
             "name": "proc_macro2",
@@ -2840,11 +2851,11 @@
         "build_dependencies": [],
         "features": []
       },
-      "gen-platform-0.1.57": {
+      "gen-platform-0.1.59": {
         "runtime_dependencies": [
           {
             "name": "gen_macros",
-            "package_key": "gen-macros-0.1.57",
+            "package_key": "gen-macros-0.1.59",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -2854,7 +2865,7 @@
           },
           {
             "name": "gen_types",
-            "package_key": "gen-types-0.1.57",
+            "package_key": "gen-types-0.1.59",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -2908,11 +2919,11 @@
         "build_dependencies": [],
         "features": []
       },
-      "gen-types-0.1.57": {
+      "gen-types-0.1.59": {
         "runtime_dependencies": [
           {
             "name": "blake3",
-            "package_key": "blake3-1.8.7",
+            "package_key": "blake3-1.8.9",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -3188,7 +3199,7 @@
           "wasm_js"
         ]
       },
-      "h2-0.4.20": {
+      "h2-0.4.21": {
         "runtime_dependencies": [
           {
             "name": "atomic_waker",
@@ -3202,7 +3213,7 @@
           },
           {
             "name": "bytes",
-            "package_key": "bytes-1.12.1",
+            "package_key": "bytes-1.12.2",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -3242,7 +3253,7 @@
           },
           {
             "name": "http",
-            "package_key": "http-1.5.0",
+            "package_key": "http-1.6.0",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -3327,7 +3338,7 @@
           },
           {
             "name": "zerocopy",
-            "package_key": "zerocopy-0.8.63",
+            "package_key": "zerocopy-0.8.66",
             "kind": "normal",
             "features": [
               "derive",
@@ -3346,7 +3357,7 @@
         "runtime_dependencies": [
           {
             "name": "byteorder",
-            "package_key": "byteorder-1.5.0",
+            "package_key": "byteorder-1.5.1",
             "kind": "normal",
             "features": [],
             "uses_default_features": false,
@@ -3358,7 +3369,7 @@
         "build_dependencies": [],
         "features": []
       },
-      "hashbrown-0.17.1": {
+      "hashbrown-0.17.2": {
         "runtime_dependencies": [],
         "build_dependencies": [],
         "features": []
@@ -3375,11 +3386,11 @@
           "alloc"
         ]
       },
-      "http-1.5.0": {
+      "http-1.6.0": {
         "runtime_dependencies": [
           {
             "name": "bytes",
-            "package_key": "bytes-1.12.1",
+            "package_key": "bytes-1.12.2",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -3408,7 +3419,7 @@
         "runtime_dependencies": [
           {
             "name": "bytes",
-            "package_key": "bytes-1.12.1",
+            "package_key": "bytes-1.12.2",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -3418,7 +3429,7 @@
           },
           {
             "name": "http",
-            "package_key": "http-1.5.0",
+            "package_key": "http-1.6.0",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -3434,7 +3445,7 @@
         "runtime_dependencies": [
           {
             "name": "bytes",
-            "package_key": "bytes-1.12.1",
+            "package_key": "bytes-1.12.2",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -3454,7 +3465,7 @@
           },
           {
             "name": "http",
-            "package_key": "http-1.5.0",
+            "package_key": "http-1.6.0",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -3474,7 +3485,7 @@
           },
           {
             "name": "pin_project_lite",
-            "package_key": "pin-project-lite-0.2.17",
+            "package_key": "pin-project-lite-0.2.19",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -3524,7 +3535,7 @@
         "build_dependencies": [],
         "features": []
       },
-      "hyper-1.12.0": {
+      "hyper-1.13.0": {
         "runtime_dependencies": [
           {
             "name": "atomic_waker",
@@ -3538,7 +3549,7 @@
           },
           {
             "name": "bytes",
-            "package_key": "bytes-1.12.1",
+            "package_key": "bytes-1.12.2",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -3568,7 +3579,7 @@
           },
           {
             "name": "h2",
-            "package_key": "h2-0.4.20",
+            "package_key": "h2-0.4.21",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -3578,7 +3589,7 @@
           },
           {
             "name": "http",
-            "package_key": "http-1.5.0",
+            "package_key": "http-1.6.0",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -3628,7 +3639,7 @@
           },
           {
             "name": "pin_project_lite",
-            "package_key": "pin-project-lite-0.2.17",
+            "package_key": "pin-project-lite-0.2.19",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -3638,7 +3649,7 @@
           },
           {
             "name": "smallvec",
-            "package_key": "smallvec-1.16.5",
+            "package_key": "smallvec-1.16.6",
             "kind": "normal",
             "features": [
               "const_generics",
@@ -3685,7 +3696,7 @@
         "runtime_dependencies": [
           {
             "name": "http",
-            "package_key": "http-1.5.0",
+            "package_key": "http-1.6.0",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -3695,7 +3706,7 @@
           },
           {
             "name": "hyper",
-            "package_key": "hyper-1.12.0",
+            "package_key": "hyper-1.13.0",
             "kind": "normal",
             "features": [],
             "uses_default_features": false,
@@ -3718,7 +3729,7 @@
           },
           {
             "name": "rustls",
-            "package_key": "rustls-0.23.46",
+            "package_key": "rustls-0.23.47",
             "kind": "normal",
             "features": [],
             "uses_default_features": false,
@@ -3792,7 +3803,7 @@
           },
           {
             "name": "bytes",
-            "package_key": "bytes-1.12.1",
+            "package_key": "bytes-1.12.2",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -3822,7 +3833,7 @@
           },
           {
             "name": "http",
-            "package_key": "http-1.5.0",
+            "package_key": "http-1.6.0",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -3852,7 +3863,7 @@
           },
           {
             "name": "hyper",
-            "package_key": "hyper-1.12.0",
+            "package_key": "hyper-1.13.0",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -3862,7 +3873,7 @@
           },
           {
             "name": "ipnet",
-            "package_key": "ipnet-2.12.2",
+            "package_key": "ipnet-2.12.3",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -3892,7 +3903,7 @@
           },
           {
             "name": "pin_project_lite",
-            "package_key": "pin-project-lite-0.2.17",
+            "package_key": "pin-project-lite-0.2.19",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -4125,7 +4136,7 @@
           },
           {
             "name": "smallvec",
-            "package_key": "smallvec-1.16.5",
+            "package_key": "smallvec-1.16.6",
             "kind": "normal",
             "features": [],
             "uses_default_features": false,
@@ -4343,7 +4354,7 @@
           },
           {
             "name": "smallvec",
-            "package_key": "smallvec-1.16.5",
+            "package_key": "smallvec-1.16.6",
             "kind": "normal",
             "features": [
               "const_generics"
@@ -4413,7 +4424,7 @@
           },
           {
             "name": "hashbrown",
-            "package_key": "hashbrown-0.17.1",
+            "package_key": "hashbrown-0.17.2",
             "kind": "normal",
             "features": [],
             "uses_default_features": false,
@@ -4449,10 +4460,11 @@
         "build_dependencies": [],
         "features": []
       },
-      "ipnet-2.12.2": {
+      "ipnet-2.12.3": {
         "runtime_dependencies": [],
         "build_dependencies": [],
         "features": [
+          "alloc",
           "default",
           "std"
         ]
@@ -4571,7 +4583,7 @@
         "build_dependencies": [],
         "features": []
       },
-      "litrs-1.0.1": {
+      "litrs-1.1.0": {
         "runtime_dependencies": [],
         "build_dependencies": [],
         "features": []
@@ -4684,7 +4696,7 @@
           "os-poll"
         ]
       },
-      "nix-0.31.3": {
+      "nix-0.31.4": {
         "runtime_dependencies": [
           {
             "name": "bitflags",
@@ -4804,7 +4816,7 @@
           },
           {
             "name": "bytes",
-            "package_key": "bytes-1.12.1",
+            "package_key": "bytes-1.12.2",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -4836,7 +4848,7 @@
           },
           {
             "name": "form_urlencoded",
-            "package_key": "form_urlencoded-1.2.2",
+            "package_key": "form_urlencoded-1.2.3",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -4868,7 +4880,7 @@
           },
           {
             "name": "http",
-            "package_key": "http-1.5.0",
+            "package_key": "http-1.6.0",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -4898,7 +4910,7 @@
           },
           {
             "name": "hyper",
-            "package_key": "hyper-1.12.0",
+            "package_key": "hyper-1.13.0",
             "kind": "normal",
             "features": [],
             "uses_default_features": false,
@@ -4928,7 +4940,7 @@
           },
           {
             "name": "nix",
-            "package_key": "nix-0.31.3",
+            "package_key": "nix-0.31.4",
             "kind": "normal",
             "features": [],
             "uses_default_features": false,
@@ -4971,7 +4983,7 @@
           },
           {
             "name": "rand",
-            "package_key": "rand-0.10.3",
+            "package_key": "rand-0.10.4",
             "kind": "normal",
             "features": [
               "std",
@@ -5079,7 +5091,7 @@
           },
           {
             "name": "url",
-            "package_key": "url-2.5.8",
+            "package_key": "url-2.5.9",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -5089,7 +5101,7 @@
           },
           {
             "name": "walkdir",
-            "package_key": "walkdir-2.5.0",
+            "package_key": "walkdir-2.5.1",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -5192,7 +5204,7 @@
           },
           {
             "name": "smallvec",
-            "package_key": "smallvec-1.16.5",
+            "package_key": "smallvec-1.16.6",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -5303,7 +5315,7 @@
           "std"
         ]
       },
-      "pin-project-lite-0.2.17": {
+      "pin-project-lite-0.2.19": {
         "runtime_dependencies": [],
         "build_dependencies": [],
         "features": []
@@ -5406,7 +5418,7 @@
         "build_dependencies": [],
         "features": []
       },
-      "postcard-1.1.3": {
+      "postcard-1.2.0": {
         "runtime_dependencies": [
           {
             "name": "cobs",
@@ -5434,9 +5446,7 @@
             "name": "serde",
             "package_key": "serde-1.0.229",
             "kind": "normal",
-            "features": [
-              "derive"
-            ],
+            "features": [],
             "uses_default_features": false,
             "optional": false,
             "target": null,
@@ -5473,7 +5483,7 @@
         "runtime_dependencies": [
           {
             "name": "toml_edit",
-            "package_key": "toml_edit-0.25.19+spec-1.1.0",
+            "package_key": "toml_edit-0.25.21+spec-1.1.0",
             "kind": "normal",
             "features": [
               "parse"
@@ -5633,7 +5643,7 @@
           },
           {
             "name": "rand",
-            "package_key": "rand-0.10.3",
+            "package_key": "rand-0.10.4",
             "kind": "normal",
             "features": [
               "alloc"
@@ -5655,7 +5665,7 @@
           },
           {
             "name": "regex_syntax",
-            "package_key": "regex-syntax-0.8.11",
+            "package_key": "regex-syntax-0.8.12",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -5747,7 +5757,7 @@
         "runtime_dependencies": [
           {
             "name": "bytes",
-            "package_key": "bytes-1.12.1",
+            "package_key": "bytes-1.12.2",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -5757,7 +5767,7 @@
           },
           {
             "name": "pin_project_lite",
-            "package_key": "pin-project-lite-0.2.17",
+            "package_key": "pin-project-lite-0.2.19",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -5799,7 +5809,7 @@
           },
           {
             "name": "rustls",
-            "package_key": "rustls-0.23.46",
+            "package_key": "rustls-0.23.47",
             "kind": "normal",
             "features": [
               "std"
@@ -5889,7 +5899,7 @@
           },
           {
             "name": "bytes",
-            "package_key": "bytes-1.12.1",
+            "package_key": "bytes-1.12.2",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -5909,7 +5919,7 @@
           },
           {
             "name": "rand",
-            "package_key": "rand-0.10.3",
+            "package_key": "rand-0.10.4",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -5919,7 +5929,7 @@
           },
           {
             "name": "rand_pcg",
-            "package_key": "rand_pcg-0.10.2",
+            "package_key": "rand_pcg-0.10.3",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -5961,7 +5971,7 @@
           },
           {
             "name": "rustls",
-            "package_key": "rustls-0.23.46",
+            "package_key": "rustls-0.23.47",
             "kind": "normal",
             "features": [
               "std"
@@ -6095,7 +6105,7 @@
           "proc-macro"
         ]
       },
-      "rand-0.10.3": {
+      "rand-0.10.4": {
         "runtime_dependencies": [
           {
             "name": "chacha20",
@@ -6165,7 +6175,7 @@
           "std"
         ]
       },
-      "rand_pcg-0.10.2": {
+      "rand_pcg-0.10.3": {
         "runtime_dependencies": [
           {
             "name": "rand_core",
@@ -6301,11 +6311,11 @@
         "build_dependencies": [],
         "features": []
       },
-      "regex-1.13.1": {
+      "regex-1.13.2": {
         "runtime_dependencies": [
           {
             "name": "regex_automata",
-            "package_key": "regex-automata-0.4.18",
+            "package_key": "regex-automata-0.4.19",
             "kind": "normal",
             "features": [
               "alloc",
@@ -6320,7 +6330,7 @@
           },
           {
             "name": "regex_syntax",
-            "package_key": "regex-syntax-0.8.11",
+            "package_key": "regex-syntax-0.8.12",
             "kind": "normal",
             "features": [],
             "uses_default_features": false,
@@ -6334,11 +6344,11 @@
           "std"
         ]
       },
-      "regex-automata-0.4.18": {
+      "regex-automata-0.4.19": {
         "runtime_dependencies": [
           {
             "name": "regex_syntax",
-            "package_key": "regex-syntax-0.8.11",
+            "package_key": "regex-syntax-0.8.12",
             "kind": "normal",
             "features": [],
             "uses_default_features": false,
@@ -6357,7 +6367,7 @@
           "syntax"
         ]
       },
-      "regex-syntax-0.8.11": {
+      "regex-syntax-0.8.12": {
         "runtime_dependencies": [],
         "build_dependencies": [],
         "features": [
@@ -6387,7 +6397,7 @@
           },
           {
             "name": "bytes",
-            "package_key": "bytes-1.12.1",
+            "package_key": "bytes-1.12.2",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -6407,7 +6417,7 @@
           },
           {
             "name": "http",
-            "package_key": "http-1.5.0",
+            "package_key": "http-1.6.0",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -6437,7 +6447,7 @@
           },
           {
             "name": "hyper",
-            "package_key": "hyper-1.12.0",
+            "package_key": "hyper-1.13.0",
             "kind": "normal",
             "features": [
               "client",
@@ -6499,7 +6509,7 @@
           },
           {
             "name": "pin_project_lite",
-            "package_key": "pin-project-lite-0.2.17",
+            "package_key": "pin-project-lite-0.2.19",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -6509,7 +6519,7 @@
           },
           {
             "name": "rustls",
-            "package_key": "rustls-0.23.46",
+            "package_key": "rustls-0.23.47",
             "kind": "normal",
             "features": [
               "std",
@@ -6647,7 +6657,7 @@
           },
           {
             "name": "url",
-            "package_key": "url-2.5.8",
+            "package_key": "url-2.5.9",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -6691,7 +6701,7 @@
           },
           {
             "name": "bytes",
-            "package_key": "bytes-1.12.1",
+            "package_key": "bytes-1.12.2",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -6721,7 +6731,7 @@
           },
           {
             "name": "h2",
-            "package_key": "h2-0.4.20",
+            "package_key": "h2-0.4.21",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -6731,7 +6741,7 @@
           },
           {
             "name": "http",
-            "package_key": "http-1.5.0",
+            "package_key": "http-1.6.0",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -6761,7 +6771,7 @@
           },
           {
             "name": "hyper",
-            "package_key": "hyper-1.12.0",
+            "package_key": "hyper-1.13.0",
             "kind": "normal",
             "features": [
               "client",
@@ -6823,7 +6833,7 @@
           },
           {
             "name": "pin_project_lite",
-            "package_key": "pin-project-lite-0.2.17",
+            "package_key": "pin-project-lite-0.2.19",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -6833,7 +6843,7 @@
           },
           {
             "name": "rustls",
-            "package_key": "rustls-0.23.46",
+            "package_key": "rustls-0.23.47",
             "kind": "normal",
             "features": [
               "std",
@@ -6953,7 +6963,7 @@
           },
           {
             "name": "url",
-            "package_key": "url-2.5.8",
+            "package_key": "url-2.5.9",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -7015,7 +7025,7 @@
         "build_dependencies": [],
         "features": []
       },
-      "rustls-0.23.46": {
+      "rustls-0.23.47": {
         "runtime_dependencies": [
           {
             "name": "aws_lc_rs",
@@ -7086,7 +7096,7 @@
           },
           {
             "name": "zeroize",
-            "package_key": "zeroize-1.9.1",
+            "package_key": "zeroize-1.9.2",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -7108,7 +7118,7 @@
         "runtime_dependencies": [
           {
             "name": "zeroize",
-            "package_key": "zeroize-1.9.1",
+            "package_key": "zeroize-1.9.2",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -7807,7 +7817,7 @@
         "runtime_dependencies": [
           {
             "name": "form_urlencoded",
-            "package_key": "form_urlencoded-1.2.2",
+            "package_key": "form_urlencoded-1.2.3",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -7954,7 +7964,7 @@
           },
           {
             "name": "gen_platform",
-            "package_key": "gen-platform-0.1.57",
+            "package_key": "gen-platform-0.1.59",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -7964,7 +7974,7 @@
           },
           {
             "name": "gen_types",
-            "package_key": "gen-types-0.1.57",
+            "package_key": "gen-types-0.1.59",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -8112,7 +8122,7 @@
           "std"
         ]
       },
-      "smallvec-1.16.5": {
+      "smallvec-1.16.6": {
         "runtime_dependencies": [],
         "build_dependencies": [],
         "features": [
@@ -8348,7 +8358,7 @@
           "proc-macro"
         ]
       },
-      "tameshi-0.1.14": {
+      "tameshi-0.1.15": {
         "runtime_dependencies": [
           {
             "name": "axum",
@@ -8362,7 +8372,7 @@
           },
           {
             "name": "blake3",
-            "package_key": "blake3-1.8.7",
+            "package_key": "blake3-1.8.9",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -8384,7 +8394,7 @@
           },
           {
             "name": "clap",
-            "package_key": "clap-4.6.7",
+            "package_key": "clap-4.6.10",
             "kind": "normal",
             "features": [
               "derive"
@@ -8396,7 +8406,7 @@
           },
           {
             "name": "const_hex",
-            "package_key": "const-hex-1.19.3",
+            "package_key": "const-hex-1.20.0",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -8599,7 +8609,7 @@
           },
           {
             "name": "uuid",
-            "package_key": "uuid-1.29.2",
+            "package_key": "uuid-1.29.3",
             "kind": "normal",
             "features": [
               "serde",
@@ -8622,7 +8632,7 @@
           },
           {
             "name": "zeroize",
-            "package_key": "zeroize-1.9.1",
+            "package_key": "zeroize-1.9.2",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -8816,7 +8826,7 @@
         "runtime_dependencies": [
           {
             "name": "bytes",
-            "package_key": "bytes-1.12.1",
+            "package_key": "bytes-1.12.2",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -8889,7 +8899,7 @@
           },
           {
             "name": "pin_project_lite",
-            "package_key": "pin-project-lite-0.2.17",
+            "package_key": "pin-project-lite-0.2.19",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -8998,7 +9008,7 @@
         "runtime_dependencies": [
           {
             "name": "rustls",
-            "package_key": "rustls-0.23.46",
+            "package_key": "rustls-0.23.47",
             "kind": "normal",
             "features": [
               "std"
@@ -9041,7 +9051,7 @@
           },
           {
             "name": "pin_project_lite",
-            "package_key": "pin-project-lite-0.2.17",
+            "package_key": "pin-project-lite-0.2.19",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -9113,7 +9123,7 @@
         "runtime_dependencies": [
           {
             "name": "bytes",
-            "package_key": "bytes-1.12.1",
+            "package_key": "bytes-1.12.2",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -9153,7 +9163,7 @@
           },
           {
             "name": "pin_project_lite",
-            "package_key": "pin-project-lite-0.2.17",
+            "package_key": "pin-project-lite-0.2.19",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -9339,7 +9349,7 @@
           "serde"
         ]
       },
-      "toml_edit-0.25.19+spec-1.1.0": {
+      "toml_edit-0.25.21+spec-1.1.0": {
         "runtime_dependencies": [
           {
             "name": "indexmap",
@@ -9365,7 +9375,7 @@
           },
           {
             "name": "toml_parser",
-            "package_key": "toml_parser-1.1.5+spec-1.1.0",
+            "package_key": "toml_parser-1.1.7+spec-1.1.0",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -9389,7 +9399,7 @@
           "parse"
         ]
       },
-      "toml_parser-1.1.5+spec-1.1.0": {
+      "toml_parser-1.1.7+spec-1.1.0": {
         "runtime_dependencies": [
           {
             "name": "winnow",
@@ -9444,7 +9454,7 @@
           },
           {
             "name": "pin_project_lite",
-            "package_key": "pin-project-lite-0.2.17",
+            "package_key": "pin-project-lite-0.2.19",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -9534,7 +9544,7 @@
           },
           {
             "name": "bytes",
-            "package_key": "bytes-1.12.1",
+            "package_key": "bytes-1.12.2",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -9554,7 +9564,7 @@
           },
           {
             "name": "http",
-            "package_key": "http-1.5.0",
+            "package_key": "http-1.6.0",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -9574,7 +9584,7 @@
           },
           {
             "name": "pin_project_lite",
-            "package_key": "pin-project-lite-0.2.17",
+            "package_key": "pin-project-lite-0.2.19",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -9614,7 +9624,7 @@
           },
           {
             "name": "url",
-            "package_key": "url-2.5.8",
+            "package_key": "url-2.5.9",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -9654,7 +9664,7 @@
           },
           {
             "name": "pin_project_lite",
-            "package_key": "pin-project-lite-0.2.17",
+            "package_key": "pin-project-lite-0.2.19",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -9806,11 +9816,11 @@
         "build_dependencies": [],
         "features": []
       },
-      "url-2.5.8": {
+      "url-2.5.9": {
         "runtime_dependencies": [
           {
             "name": "form_urlencoded",
-            "package_key": "form_urlencoded-1.2.2",
+            "package_key": "form_urlencoded-1.2.3",
             "kind": "normal",
             "features": [
               "alloc"
@@ -9880,7 +9890,7 @@
         "build_dependencies": [],
         "features": []
       },
-      "uuid-1.29.2": {
+      "uuid-1.29.3": {
         "runtime_dependencies": [
           {
             "name": "getrandom",
@@ -10027,7 +10037,7 @@
         "build_dependencies": [],
         "features": []
       },
-      "walkdir-2.5.0": {
+      "walkdir-2.5.1": {
         "runtime_dependencies": [
           {
             "name": "same_file",
@@ -10198,11 +10208,11 @@
         "build_dependencies": [],
         "features": []
       },
-      "zerocopy-0.8.63": {
+      "zerocopy-0.8.66": {
         "runtime_dependencies": [
           {
             "name": "zerocopy_derive",
-            "package_key": "zerocopy-derive-0.8.63",
+            "package_key": "zerocopy-derive-0.8.66",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -10212,7 +10222,7 @@
           },
           {
             "name": "zerocopy_derive",
-            "package_key": "zerocopy-derive-0.8.63",
+            "package_key": "zerocopy-derive-0.8.66",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -10228,7 +10238,7 @@
           "zerocopy-derive"
         ]
       },
-      "zerocopy-derive-0.8.63": {
+      "zerocopy-derive-0.8.66": {
         "runtime_dependencies": [
           {
             "name": "proc_macro2",
@@ -10333,7 +10343,7 @@
         "build_dependencies": [],
         "features": []
       },
-      "zeroize-1.9.1": {
+      "zeroize-1.9.2": {
         "runtime_dependencies": [
           {
             "name": "zeroize_derive",
@@ -10521,11 +10531,11 @@
     "targets": {
       "aarch64-apple-darwin": {
         "overrides": {
-          "blake3-1.8.7": {
+          "blake3-1.8.9": {
             "runtime_dependencies": [
               {
                 "name": "arrayvec",
-                "package_key": "arrayvec-0.7.8",
+                "package_key": "arrayvec-0.7.9",
                 "kind": "normal",
                 "features": [],
                 "uses_default_features": false,
@@ -10545,7 +10555,7 @@
               },
               {
                 "name": "constant_time_eq",
-                "package_key": "constant_time_eq-0.4.2",
+                "package_key": "constant_time_eq-0.6.2",
                 "kind": "normal",
                 "features": [],
                 "uses_default_features": false,
@@ -10557,7 +10567,7 @@
             "build_dependencies": [
               {
                 "name": "cc",
-                "package_key": "cc-1.11.2",
+                "package_key": "cc-1.12.0",
                 "kind": "build",
                 "features": [],
                 "uses_default_features": true,
@@ -10599,7 +10609,7 @@
               "rng"
             ]
           },
-          "const-hex-1.19.3": {
+          "const-hex-1.20.0": {
             "runtime_dependencies": [
               {
                 "name": "cfg_if",
@@ -10746,7 +10756,7 @@
               },
               {
                 "name": "zeroize",
-                "package_key": "zeroize-1.9.1",
+                "package_key": "zeroize-1.9.2",
                 "kind": "normal",
                 "features": [],
                 "uses_default_features": false,
@@ -10921,7 +10931,7 @@
               },
               {
                 "name": "walkdir",
-                "package_key": "walkdir-2.5.0",
+                "package_key": "walkdir-2.5.1",
                 "kind": "normal",
                 "features": [],
                 "uses_default_features": true,
@@ -11054,7 +11064,7 @@
             "build_dependencies": [
               {
                 "name": "cc",
-                "package_key": "cc-1.11.2",
+                "package_key": "cc-1.12.0",
                 "kind": "build",
                 "features": [],
                 "uses_default_features": false,
@@ -11175,7 +11185,7 @@
               },
               {
                 "name": "rustls",
-                "package_key": "rustls-0.23.46",
+                "package_key": "rustls-0.23.47",
                 "kind": "normal",
                 "features": [
                   "std"
@@ -11303,11 +11313,11 @@
       },
       "aarch64-unknown-linux-gnu": {
         "overrides": {
-          "blake3-1.8.7": {
+          "blake3-1.8.9": {
             "runtime_dependencies": [
               {
                 "name": "arrayvec",
-                "package_key": "arrayvec-0.7.8",
+                "package_key": "arrayvec-0.7.9",
                 "kind": "normal",
                 "features": [],
                 "uses_default_features": false,
@@ -11327,7 +11337,7 @@
               },
               {
                 "name": "constant_time_eq",
-                "package_key": "constant_time_eq-0.4.2",
+                "package_key": "constant_time_eq-0.6.2",
                 "kind": "normal",
                 "features": [],
                 "uses_default_features": false,
@@ -11339,7 +11349,7 @@
             "build_dependencies": [
               {
                 "name": "cc",
-                "package_key": "cc-1.11.2",
+                "package_key": "cc-1.12.0",
                 "kind": "build",
                 "features": [],
                 "uses_default_features": true,
@@ -11381,7 +11391,7 @@
               "rng"
             ]
           },
-          "const-hex-1.19.3": {
+          "const-hex-1.20.0": {
             "runtime_dependencies": [
               {
                 "name": "cfg_if",
@@ -11491,7 +11501,7 @@
               },
               {
                 "name": "zeroize",
-                "package_key": "zeroize-1.9.1",
+                "package_key": "zeroize-1.9.2",
                 "kind": "normal",
                 "features": [],
                 "uses_default_features": false,
@@ -11711,7 +11721,7 @@
               },
               {
                 "name": "walkdir",
-                "package_key": "walkdir-2.5.0",
+                "package_key": "walkdir-2.5.1",
                 "kind": "normal",
                 "features": [],
                 "uses_default_features": true,
@@ -11789,7 +11799,7 @@
             "build_dependencies": [
               {
                 "name": "cc",
-                "package_key": "cc-1.11.2",
+                "package_key": "cc-1.12.0",
                 "kind": "build",
                 "features": [],
                 "uses_default_features": false,
@@ -11949,7 +11959,7 @@
               },
               {
                 "name": "rustls",
-                "package_key": "rustls-0.23.46",
+                "package_key": "rustls-0.23.47",
                 "kind": "normal",
                 "features": [
                   "std"
@@ -12007,11 +12017,11 @@
       },
       "aarch64-unknown-linux-musl": {
         "overrides": {
-          "blake3-1.8.7": {
+          "blake3-1.8.9": {
             "runtime_dependencies": [
               {
                 "name": "arrayvec",
-                "package_key": "arrayvec-0.7.8",
+                "package_key": "arrayvec-0.7.9",
                 "kind": "normal",
                 "features": [],
                 "uses_default_features": false,
@@ -12031,7 +12041,7 @@
               },
               {
                 "name": "constant_time_eq",
-                "package_key": "constant_time_eq-0.4.2",
+                "package_key": "constant_time_eq-0.6.2",
                 "kind": "normal",
                 "features": [],
                 "uses_default_features": false,
@@ -12043,7 +12053,7 @@
             "build_dependencies": [
               {
                 "name": "cc",
-                "package_key": "cc-1.11.2",
+                "package_key": "cc-1.12.0",
                 "kind": "build",
                 "features": [],
                 "uses_default_features": true,
@@ -12085,7 +12095,7 @@
               "rng"
             ]
           },
-          "const-hex-1.19.3": {
+          "const-hex-1.20.0": {
             "runtime_dependencies": [
               {
                 "name": "cfg_if",
@@ -12195,7 +12205,7 @@
               },
               {
                 "name": "zeroize",
-                "package_key": "zeroize-1.9.1",
+                "package_key": "zeroize-1.9.2",
                 "kind": "normal",
                 "features": [],
                 "uses_default_features": false,
@@ -12415,7 +12425,7 @@
               },
               {
                 "name": "walkdir",
-                "package_key": "walkdir-2.5.0",
+                "package_key": "walkdir-2.5.1",
                 "kind": "normal",
                 "features": [],
                 "uses_default_features": true,
@@ -12493,7 +12503,7 @@
             "build_dependencies": [
               {
                 "name": "cc",
-                "package_key": "cc-1.11.2",
+                "package_key": "cc-1.12.0",
                 "kind": "build",
                 "features": [],
                 "uses_default_features": false,
@@ -12653,7 +12663,7 @@
               },
               {
                 "name": "rustls",
-                "package_key": "rustls-0.23.46",
+                "package_key": "rustls-0.23.47",
                 "kind": "normal",
                 "features": [
                   "std"
@@ -12711,11 +12721,11 @@
       },
       "x86_64-apple-darwin": {
         "overrides": {
-          "blake3-1.8.7": {
+          "blake3-1.8.9": {
             "runtime_dependencies": [
               {
                 "name": "arrayvec",
-                "package_key": "arrayvec-0.7.8",
+                "package_key": "arrayvec-0.7.9",
                 "kind": "normal",
                 "features": [],
                 "uses_default_features": false,
@@ -12735,7 +12745,7 @@
               },
               {
                 "name": "constant_time_eq",
-                "package_key": "constant_time_eq-0.4.2",
+                "package_key": "constant_time_eq-0.6.2",
                 "kind": "normal",
                 "features": [],
                 "uses_default_features": false,
@@ -12757,7 +12767,7 @@
             "build_dependencies": [
               {
                 "name": "cc",
-                "package_key": "cc-1.11.2",
+                "package_key": "cc-1.12.0",
                 "kind": "build",
                 "features": [],
                 "uses_default_features": true,
@@ -12809,7 +12819,7 @@
               "rng"
             ]
           },
-          "const-hex-1.19.3": {
+          "const-hex-1.20.0": {
             "runtime_dependencies": [
               {
                 "name": "cfg_if",
@@ -12823,7 +12833,7 @@
               },
               {
                 "name": "cpufeatures",
-                "package_key": "cpufeatures-0.2.17",
+                "package_key": "cpufeatures-0.3.1",
                 "kind": "normal",
                 "features": [],
                 "uses_default_features": true,
@@ -12950,7 +12960,7 @@
               },
               {
                 "name": "zeroize",
-                "package_key": "zeroize-1.9.1",
+                "package_key": "zeroize-1.9.2",
                 "kind": "normal",
                 "features": [],
                 "uses_default_features": false,
@@ -13173,7 +13183,7 @@
               },
               {
                 "name": "walkdir",
-                "package_key": "walkdir-2.5.0",
+                "package_key": "walkdir-2.5.1",
                 "kind": "normal",
                 "features": [],
                 "uses_default_features": true,
@@ -13286,7 +13296,7 @@
             "build_dependencies": [
               {
                 "name": "cc",
-                "package_key": "cc-1.11.2",
+                "package_key": "cc-1.12.0",
                 "kind": "build",
                 "features": [],
                 "uses_default_features": false,
@@ -13407,7 +13417,7 @@
               },
               {
                 "name": "rustls",
-                "package_key": "rustls-0.23.46",
+                "package_key": "rustls-0.23.47",
                 "kind": "normal",
                 "features": [
                   "std"
@@ -13561,11 +13571,11 @@
       },
       "x86_64-unknown-linux-gnu": {
         "overrides": {
-          "blake3-1.8.7": {
+          "blake3-1.8.9": {
             "runtime_dependencies": [
               {
                 "name": "arrayvec",
-                "package_key": "arrayvec-0.7.8",
+                "package_key": "arrayvec-0.7.9",
                 "kind": "normal",
                 "features": [],
                 "uses_default_features": false,
@@ -13585,7 +13595,7 @@
               },
               {
                 "name": "constant_time_eq",
-                "package_key": "constant_time_eq-0.4.2",
+                "package_key": "constant_time_eq-0.6.2",
                 "kind": "normal",
                 "features": [],
                 "uses_default_features": false,
@@ -13607,7 +13617,7 @@
             "build_dependencies": [
               {
                 "name": "cc",
-                "package_key": "cc-1.11.2",
+                "package_key": "cc-1.12.0",
                 "kind": "build",
                 "features": [],
                 "uses_default_features": true,
@@ -13659,7 +13669,7 @@
               "rng"
             ]
           },
-          "const-hex-1.19.3": {
+          "const-hex-1.20.0": {
             "runtime_dependencies": [
               {
                 "name": "cfg_if",
@@ -13673,7 +13683,7 @@
               },
               {
                 "name": "cpufeatures",
-                "package_key": "cpufeatures-0.2.17",
+                "package_key": "cpufeatures-0.3.1",
                 "kind": "normal",
                 "features": [],
                 "uses_default_features": true,
@@ -13763,7 +13773,7 @@
               },
               {
                 "name": "zeroize",
-                "package_key": "zeroize-1.9.1",
+                "package_key": "zeroize-1.9.2",
                 "kind": "normal",
                 "features": [],
                 "uses_default_features": false,
@@ -14031,7 +14041,7 @@
               },
               {
                 "name": "walkdir",
-                "package_key": "walkdir-2.5.0",
+                "package_key": "walkdir-2.5.1",
                 "kind": "normal",
                 "features": [],
                 "uses_default_features": true,
@@ -14089,7 +14099,7 @@
             "build_dependencies": [
               {
                 "name": "cc",
-                "package_key": "cc-1.11.2",
+                "package_key": "cc-1.12.0",
                 "kind": "build",
                 "features": [],
                 "uses_default_features": false,
@@ -14249,7 +14259,7 @@
               },
               {
                 "name": "rustls",
-                "package_key": "rustls-0.23.46",
+                "package_key": "rustls-0.23.47",
                 "kind": "normal",
                 "features": [
                   "std"
@@ -14333,11 +14343,11 @@
       },
       "x86_64-unknown-linux-musl": {
         "overrides": {
-          "blake3-1.8.7": {
+          "blake3-1.8.9": {
             "runtime_dependencies": [
               {
                 "name": "arrayvec",
-                "package_key": "arrayvec-0.7.8",
+                "package_key": "arrayvec-0.7.9",
                 "kind": "normal",
                 "features": [],
                 "uses_default_features": false,
@@ -14357,7 +14367,7 @@
               },
               {
                 "name": "constant_time_eq",
-                "package_key": "constant_time_eq-0.4.2",
+                "package_key": "constant_time_eq-0.6.2",
                 "kind": "normal",
                 "features": [],
                 "uses_default_features": false,
@@ -14379,7 +14389,7 @@
             "build_dependencies": [
               {
                 "name": "cc",
-                "package_key": "cc-1.11.2",
+                "package_key": "cc-1.12.0",
                 "kind": "build",
                 "features": [],
                 "uses_default_features": true,
@@ -14431,7 +14441,7 @@
               "rng"
             ]
           },
-          "const-hex-1.19.3": {
+          "const-hex-1.20.0": {
             "runtime_dependencies": [
               {
                 "name": "cfg_if",
@@ -14445,7 +14455,7 @@
               },
               {
                 "name": "cpufeatures",
-                "package_key": "cpufeatures-0.2.17",
+                "package_key": "cpufeatures-0.3.1",
                 "kind": "normal",
                 "features": [],
                 "uses_default_features": true,
@@ -14535,7 +14545,7 @@
               },
               {
                 "name": "zeroize",
-                "package_key": "zeroize-1.9.1",
+                "package_key": "zeroize-1.9.2",
                 "kind": "normal",
                 "features": [],
                 "uses_default_features": false,
@@ -14803,7 +14813,7 @@
               },
               {
                 "name": "walkdir",
-                "package_key": "walkdir-2.5.0",
+                "package_key": "walkdir-2.5.1",
                 "kind": "normal",
                 "features": [],
                 "uses_default_features": true,
@@ -14861,7 +14871,7 @@
             "build_dependencies": [
               {
                 "name": "cc",
-                "package_key": "cc-1.11.2",
+                "package_key": "cc-1.12.0",
                 "kind": "build",
                 "features": [],
                 "uses_default_features": false,
@@ -15021,7 +15031,7 @@
               },
               {
                 "name": "rustls",
-                "package_key": "rustls-0.23.46",
+                "package_key": "rustls-0.23.47",
                 "kind": "normal",
                 "features": [
                   "std"
@@ -15127,7 +15137,7 @@
     "arc-swap-1.9.5": {
       "edition": "2018"
     },
-    "arrayvec-0.7.8": {
+    "arrayvec-0.7.9": {
       "edition": "2018"
     },
     "async-trait-0.1.92": {
@@ -15177,7 +15187,7 @@
     "bitflags-2.13.2": {
       "edition": "2021"
     },
-    "blake3-1.8.7": {
+    "blake3-1.8.9": {
       "edition": "2024",
       "build_script": "build.rs"
     },
@@ -15201,16 +15211,16 @@
       "edition": "2018",
       "proc_macro": true
     },
-    "byteorder-1.5.0": {
+    "byteorder-1.5.1": {
       "edition": "2021"
     },
-    "bytes-1.12.1": {
+    "bytes-1.12.2": {
       "edition": "2021"
     },
     "cast-0.3.0": {
       "edition": "2018"
     },
-    "cc-1.11.2": {
+    "cc-1.12.0": {
       "edition": "2021"
     },
     "cfg-if-1.0.5": {
@@ -15234,7 +15244,7 @@
     "ciborium-ll-0.2.2": {
       "edition": "2021"
     },
-    "clap-4.6.7": {
+    "clap-4.6.10": {
       "edition": "2024",
       "binaries": [
         {
@@ -15243,14 +15253,14 @@
         }
       ]
     },
-    "clap_builder-4.6.7": {
+    "clap_builder-4.6.10": {
       "edition": "2024"
     },
-    "clap_derive-4.6.7": {
+    "clap_derive-4.6.9": {
       "edition": "2024",
       "proc_macro": true
     },
-    "clap_lex-1.1.1": {
+    "clap_lex-1.1.2": {
       "edition": "2024"
     },
     "cmake-0.1.58": {
@@ -15265,14 +15275,15 @@
     "const-crc32-nostd-1.3.1": {
       "edition": "2021"
     },
-    "const-hex-1.19.3": {
-      "edition": "2021"
+    "const-hex-1.20.0": {
+      "edition": "2024"
     },
     "const-oid-0.9.6": {
       "edition": "2021"
     },
-    "constant_time_eq-0.4.2": {
-      "edition": "2024"
+    "constant_time_eq-0.6.2": {
+      "edition": "2021",
+      "build_script": "build.rs"
     },
     "core-foundation-0.10.1": {
       "edition": "2021"
@@ -15404,7 +15415,7 @@
       "edition": "2018",
       "build_script": "build.rs"
     },
-    "find-msvc-tools-0.1.15": {
+    "find-msvc-tools-0.1.16": {
       "edition": "2021"
     },
     "fnv-1.0.7": {
@@ -15414,7 +15425,7 @@
         "path": "lib.rs"
       }
     },
-    "form_urlencoded-1.2.2": {
+    "form_urlencoded-1.2.3": {
       "edition": "2018"
     },
     "frost-core-3.0.0": {
@@ -15457,14 +15468,14 @@
     "futures-util-0.3.34": {
       "edition": "2018"
     },
-    "gen-macros-0.1.57": {
+    "gen-macros-0.1.59": {
       "edition": "2024",
       "proc_macro": true
     },
-    "gen-platform-0.1.57": {
+    "gen-platform-0.1.59": {
       "edition": "2024"
     },
-    "gen-types-0.1.57": {
+    "gen-types-0.1.59": {
       "edition": "2024"
     },
     "generic-array-0.14.7": {
@@ -15481,7 +15492,7 @@
       "edition": "2024",
       "build_script": "build.rs"
     },
-    "h2-0.4.20": {
+    "h2-0.4.21": {
       "edition": "2021"
     },
     "half-2.7.1": {
@@ -15490,7 +15501,7 @@
     "hash32-0.2.1": {
       "edition": "2015"
     },
-    "hashbrown-0.17.1": {
+    "hashbrown-0.17.2": {
       "edition": "2024"
     },
     "heapless-0.7.17": {
@@ -15503,7 +15514,7 @@
     "hex-0.4.3": {
       "edition": "2018"
     },
-    "http-1.5.0": {
+    "http-1.6.0": {
       "edition": "2021"
     },
     "http-body-1.1.0": {
@@ -15525,7 +15536,7 @@
     "hybrid-array-0.4.15": {
       "edition": "2024"
     },
-    "hyper-1.12.0": {
+    "hyper-1.13.0": {
       "edition": "2021"
     },
     "hyper-rustls-0.27.10": {
@@ -15582,7 +15593,7 @@
     "inventory-0.3.25": {
       "edition": "2021"
     },
-    "ipnet-2.12.2": {
+    "ipnet-2.12.3": {
       "edition": "2018"
     },
     "is-terminal-0.4.17": {
@@ -15616,7 +15627,7 @@
     "litemap-0.8.3": {
       "edition": "2021"
     },
-    "litrs-1.0.1": {
+    "litrs-1.1.0": {
       "edition": "2021"
     },
     "lock_api-0.4.14": {
@@ -15647,7 +15658,7 @@
     "mio-1.2.5": {
       "edition": "2021"
     },
-    "nix-0.31.3": {
+    "nix-0.31.4": {
       "edition": "2021",
       "build_script": "build.rs"
     },
@@ -15696,7 +15707,7 @@
     "percent-encoding-2.3.2": {
       "edition": "2018"
     },
-    "pin-project-lite-0.2.17": {
+    "pin-project-lite-0.2.19": {
       "edition": "2018"
     },
     "pkcs8-0.10.2": {
@@ -15714,7 +15725,7 @@
     "plotters-svg-0.3.7": {
       "edition": "2018"
     },
-    "postcard-1.1.3": {
+    "postcard-1.2.0": {
       "edition": "2021"
     },
     "potential_utf-0.1.6": {
@@ -15755,7 +15766,7 @@
       "edition": "2021",
       "build_script": "build.rs"
     },
-    "rand-0.10.3": {
+    "rand-0.10.4": {
       "edition": "2024"
     },
     "rand_core-0.10.1": {
@@ -15764,7 +15775,7 @@
     "rand_core-0.6.4": {
       "edition": "2018"
     },
-    "rand_pcg-0.10.2": {
+    "rand_pcg-0.10.3": {
       "edition": "2024"
     },
     "rand_xorshift-0.5.0": {
@@ -15786,13 +15797,13 @@
       "edition": "2021",
       "proc_macro": true
     },
-    "regex-1.13.1": {
+    "regex-1.13.2": {
       "edition": "2021"
     },
-    "regex-automata-0.4.18": {
+    "regex-automata-0.4.19": {
       "edition": "2021"
     },
-    "regex-syntax-0.8.11": {
+    "regex-syntax-0.8.12": {
       "edition": "2021"
     },
     "reqwest-0.12.28": {
@@ -15819,7 +15830,7 @@
       "edition": "2021",
       "build_script": "build.rs"
     },
-    "rustls-0.23.46": {
+    "rustls-0.23.47": {
       "edition": "2021",
       "build_script": "build.rs"
     },
@@ -15943,7 +15954,7 @@
     "slab-0.4.12": {
       "edition": "2018"
     },
-    "smallvec-1.16.5": {
+    "smallvec-1.16.6": {
       "edition": "2018"
     },
     "socket2-0.6.5": {
@@ -15979,7 +15990,7 @@
     "synstructure-0.14.0": {
       "edition": "2018"
     },
-    "tameshi-0.1.14": {
+    "tameshi-0.1.15": {
       "edition": "2024",
       "lib_target": {
         "name": "tameshi",
@@ -16043,10 +16054,10 @@
     "toml_edit-0.22.27": {
       "edition": "2021"
     },
-    "toml_edit-0.25.19+spec-1.1.0": {
+    "toml_edit-0.25.21+spec-1.1.0": {
       "edition": "2024"
     },
-    "toml_parser-1.1.5+spec-1.1.0": {
+    "toml_parser-1.1.7+spec-1.1.0": {
       "edition": "2024"
     },
     "toml_write-0.1.2": {
@@ -16106,7 +16117,7 @@
     "untrusted-0.9.0": {
       "edition": "2018"
     },
-    "url-2.5.8": {
+    "url-2.5.9": {
       "edition": "2018"
     },
     "utf8_iter-1.1.0": {
@@ -16118,7 +16129,7 @@
     "utf_types-1.0.0": {
       "edition": "2021"
     },
-    "uuid-1.29.2": {
+    "uuid-1.29.3": {
       "edition": "2021"
     },
     "version_check-0.9.5": {
@@ -16148,7 +16159,7 @@
         }
       ]
     },
-    "walkdir-2.5.0": {
+    "walkdir-2.5.1": {
       "edition": "2018"
     },
     "want-0.3.2": {
@@ -16176,11 +16187,11 @@
       "edition": "2021",
       "proc_macro": true
     },
-    "zerocopy-0.8.63": {
+    "zerocopy-0.8.66": {
       "edition": "2021",
       "build_script": "build.rs"
     },
-    "zerocopy-derive-0.8.63": {
+    "zerocopy-derive-0.8.66": {
       "edition": "2021",
       "proc_macro": true
     },
@@ -16191,7 +16202,7 @@
       "edition": "2021",
       "proc_macro": true
     },
-    "zeroize-1.9.1": {
+    "zeroize-1.9.2": {
       "edition": "2024"
     },
     "zeroize_derive-1.5.0": {
